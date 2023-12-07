@@ -113,9 +113,7 @@ export default () => {
 De esta forma si ponemos a correr mfe-shell tendremos nuestro primer render de lo contario aparecerá un mensaje de error.
 
 
-
-
-
+![.](https://github.com/pmNiko/mf-auth/blob/main/images/card-container.png?raw=true)
 
 
 
